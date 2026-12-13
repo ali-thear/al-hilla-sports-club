@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نادي الحلة الرياضي - عن النادي</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <a href="index.html" class="logo"><h1>نادي الحله الرياضي</h1></a>
+      <nav aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عن النادي</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="about-intro">
+        <img src="images/photo_2026-12-13_14-01-32.jpg" alt="ملعب نادي الحلة الرياضي في مدينة الحلة">
+        <div>
+          <h1 class="sub-title">من نحن ورسالتنا</h1>
+          <p>
+            نادي الحلة الرياضي مؤسسة رياضية في مدينة الحلة مركز محافظة بابل، انطلقت نشاطاته
+            الرياضية عام 1953 وسُجل رسمياً عام 1964 لخدمة الشباب والرياضيين في المحافظة.
+          </p>
+          <p>
+            رسالتنا هي رعاية المواهب الرياضية، ونشر ثقافة اللياقة البدنية والروح الرياضية،
+            وتمثيل مدينة الحلة وبابل بصورة مشرفة في مختلف الألعاب والبطولات.
+          </p>
+          <a href="https://maps.app.goo.gl/ZaZnXVwNp2LGfYqy9?g_st=ac" target="_blank" rel="noopener noreferrer" class="btn">موقع الملعب على الخريطة</a>
+        </div>
+      </div>
+
+      <h2 class="sub-title">صور من أنشطة النادي</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="images/e.jpg" alt="أرضية ملعب نادي الحلة الرياضي في بابل">
+          <p>ملعب نادي الحلة الرياضي - بابل</p>
+        </div>
+        <div class="gallery-item">
+          <img src="images/b.jpg" alt="تدريب لاعبي كرة القدم في نادي الحلة">
+          <p>حصص التدريب واللياقة البدنية</p>
+        </div>
+        <div class="gallery-item">
+          <img src="images/a.jpg" alt="كؤوس وإنجازات نادي الحلة الرياضي">
+          <p>المشاركات والإنجازات الرياضية</p>
+        </div>
+      </div>
+
+      <h2 class="sub-title">جدول الحصص التدريبية الأسبوعي</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>اليوم</th>
+              <th>الفئة</th>
+              <th>الوقت</th>
+              <th>نوع التمرين</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>السبت</td>
+              <td>الناشئون</td>
+              <td>4:00 - 5:30 عصراً</td>
+              <td>مهارات وتمرير</td>
+            </tr>
+            <tr>
+              <td>الأحد</td>
+              <td>الشباب</td>
+              <td>4:30 - 6:00 عصراً</td>
+              <td>لياقة وسرعة</td>
+            </tr>
+            <tr>
+              <td>الثلاثاء</td>
+              <td>الفريق الأول</td>
+              <td>4:00 - 5:45 عصراً</td>
+              <td>تكتيك ومباراة مصغرة</td>
+            </tr>
+            <tr>
+              <td>الخميس</td>
+              <td>جميع الفئات</td>
+              <td>4:00 - 5:30 عصراً</td>
+              <td>مباراة تدريبية</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h2 class="sub-title">حاسبة السعرات الحرارية للتمرين</h2>
+        <div class="field">
+          <label for="weight">الوزن (كغم)</label>
+          <input type="number" id="weight" placeholder="مثال: 75">
+        </div>
+        <div class="field">
+          <label for="mins">مدة التمرين (دقيقة)</label>
+          <input type="number" id="mins" placeholder="مثال: 60">
+        </div>
+        <button type="button" id="calcBtn" class="btn">احسب السعرات</button>
+        <p id="calOut" class="result-box">أدخل الوزن ومدة التمرين ثم اضغط احسب السعرات.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>نادي الحلة الرياضي - مدينة الحلة، محافظة بابل</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
